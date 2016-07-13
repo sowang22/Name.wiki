@@ -13,8 +13,7 @@ Welcome to the Name wiki!
     * [Week 2](#week-2)
     * [Week 3](#week-3)
     * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
+    
 
 ---
 
@@ -64,21 +63,15 @@ _planning your app_
 * [get app layout/overview planned, set up Parse server and classes]
 
 #### Week 2
-_finishing a usable build_
-* [finish the layout/UI]
+_construction_
+* [finish Mapkit,get pins & map to show up, toggle for privacy]
 
 #### Week 3
-* [coding]
+* [coding, check on map interactions, connect Parse to pins]
 
 #### Week 4
-* [finalize the code, start polishing]
+* [polishing, debug, UI improvements]
 
-#### Week 5
-_starting the polish_
-* [finish polishing, send to app store]
 
-#### Week 6
-_submitting to the App Store_
-* [submit to app store, if there's extra time, add a class feature to limit visibility to a specific "class", maybe a messaging system]
 
 [Back to top ^](#)
