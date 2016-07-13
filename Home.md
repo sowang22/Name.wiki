@@ -47,10 +47,10 @@ Welcome to the Name wiki!
 * View Controllers
   * [home, map, account settings]
 * Other Classes
-  * []
+  * [MKUserLocation, MKPinAnnotationView, MKMapView ]
 
 #### Data models
-* [list all Parse data models your app will need]
+* [account - username & password, profile]
 
 [Back to top ^](#)
 
@@ -79,6 +79,6 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
-* [submit to app store]
+* [submit to app store, if there's extra time, add a class feature to limit visibility to a specific "class"]
 
 [Back to top ^](#)
