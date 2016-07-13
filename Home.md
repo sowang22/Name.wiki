@@ -61,7 +61,7 @@ Welcome to the Name wiki!
 
 #### Week 1
 _planning your app_
-* [get app layout/overview planned, start constructing]
+* [get app layout/overview planned, set up Parse server and classes]
 
 #### Week 2
 _finishing a usable build_
