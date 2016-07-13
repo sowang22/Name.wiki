@@ -43,11 +43,11 @@ Welcome to the Name wiki!
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [home, map, profile, account]
+  * [home, map, profile, account, sign in, sign up]
 * View Controllers
   * [home, map, account settings]
 * Other Classes
-  * [MKUserLocation, MKPinAnnotationView, MKMapView ]
+  * [PFGeoLocation, MKPinAnnotationView, MKMapView ]
 
 #### Data models
 * [account - username & password, profile]
