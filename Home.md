@@ -79,6 +79,6 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
-* [submit to app store, if there's extra time, add a class feature to limit visibility to a specific "class"]
+* [submit to app store, if there's extra time, add a class feature to limit visibility to a specific "class", maybe a messaging system]
 
 [Back to top ^](#)
