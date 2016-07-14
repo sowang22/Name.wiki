@@ -44,12 +44,12 @@ Welcome to the Name wiki!
 * Views
   * [home, map, profile, account, sign in, sign up]
 * View Controllers
-  * [home, map, account settings]
+  * [home, map, account settings, opening login screen, sign up]
 * Other Classes
-  * [PFGeoLocation, MKPinAnnotationView, MKMapView ]
+  * [PFGeoLocation, MKPinAnnotationView, MKMapView]
 
 #### Data models
-* [account - username & password, profile]
+* [account - username & password, profile, boolean - discoverable, array of users, Name, location]
 
 [Back to top ^](#)
 
@@ -64,7 +64,7 @@ _planning your app_
 
 #### Week 2
 _construction_
-* [finish Mapkit,get pins & map to show up, toggle for privacy]
+* [implement Mapkit,get pins & map to show up, toggle for privacy]
 
 #### Week 3
 * [coding, check on map interactions, connect Parse to pins]
